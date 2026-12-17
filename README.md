@@ -1,6 +1,6 @@
-Teste da API do Mercado Livre
+API do Mercado Livre
 
-Aplicação em desenvolvimento para testar a integração com a API do Mercado Livre.
+Aplicação em desenvolvimento para a integração com a API do Mercado Livre.
 
 Objetivo
 
